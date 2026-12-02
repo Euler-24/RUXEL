@@ -1,0 +1,5 @@
+{"analyze":{"domaine":"general","confiance_domaine":"basse","categorie":"Projet à préciser","cible_probable":["Particuliers","Entreprises"],"contexte":"__PAYS__"},
+ "originality":{"solutions":[{"nom":"Offres existantes du même secteur","note":"À identifier précisément"}],
+  "fonctionnalites":[{"nom":"Fonction principale de l'idée","statut":"nouvelle","importance":"moins_importante","niveau":0.5}],
+  "conseil":"Faites une vraie recherche d'antériorité avant de vous lancer."},
+ "variants":{"variantes":[{"id":"A","nom":"Version simple","cout_conception":200000,"cout_unitaire":8000,"confiance":"basse","composants":["Prototype minimal"]},{"id":"B","nom":"Version complète","cout_conception":600000,"cout_unitaire":15000,"confiance":"basse","composants":["Produit fini","Marque et emballage"]}]}}

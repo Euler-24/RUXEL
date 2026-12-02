@@ -1,0 +1,107 @@
+{
+ "domaine": "general",
+ "nom": "Général",
+ "modele": "unique",
+ "duree_mois": 12,
+ "base_adoption": 0.4,
+ "prix_reference": 20000,
+ "taille_marche_defaut": 1000,
+ "parametres": [
+  {
+   "id": "qualite",
+   "nom": "Qualité du produit",
+   "unite": "/100",
+   "role": "qualite",
+   "champ": "niveaux",
+   "defaut": 75,
+   "confiance": "moyenne"
+  },
+  {
+   "id": "prix",
+   "nom": "Prix de vente",
+   "unite": "F",
+   "role": "prix",
+   "champ": "prix_marge",
+   "marge_defaut": 12000,
+   "defaut": 20000,
+   "confiance": "moyenne"
+  },
+  {
+   "id": "quantite",
+   "nom": "Nombre de produits réalisés",
+   "unite": "",
+   "role": "quantite",
+   "min": 50,
+   "max": 5000,
+   "defaut": 500,
+   "champ": "curseur",
+   "confiance": "moyenne"
+  },
+  {
+   "id": "marketing",
+   "nom": "Budget marketing",
+   "unite": "F",
+   "role": "marketing",
+   "min": 0,
+   "max": 2000000,
+   "defaut": 200000,
+   "champ": "curseur",
+   "confiance": "moyenne"
+  }
+ ],
+ "scene": {
+  "forme": "generique"
+ },
+ "population": {
+  "segments": [
+   {
+    "id": "particulier",
+    "nom": "Particulier",
+    "n": 600,
+    "pouvoir": [
+     100000,
+     0.8
+    ],
+    "wtp0": 1.0,
+    "usage": 3,
+    "exigence": [
+     4.5,
+     5.5
+    ],
+    "heterogeneite": 0.62
+   },
+   {
+    "id": "entreprise",
+    "nom": "Entreprise",
+    "n": 200,
+    "pouvoir": [
+     1000000.0,
+     0.9
+    ],
+    "wtp0": 1.0,
+    "usage": 5,
+    "exigence": [
+     6.5,
+     3.5
+    ],
+    "heterogeneite": 0.89
+   },
+   {
+    "id": "public",
+    "nom": "Institution publique",
+    "n": 100,
+    "pouvoir": [
+     5000000.0,
+     0.9
+    ],
+    "wtp0": 1.0,
+    "usage": 4,
+    "exigence": [
+     6,
+     4
+    ],
+    "heterogeneite": 0.73
+   }
+  ]
+ }
+}

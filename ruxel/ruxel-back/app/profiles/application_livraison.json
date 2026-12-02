@@ -1,0 +1,119 @@
+{
+ "domaine": "application",
+ "nom": "Application",
+ "modele": "recurrent",
+ "duree_mois": 12,
+ "base_adoption": 0.4,
+ "retention": 0.85,
+ "prix_reference": 500,
+ "taille_marche_defaut": 1500,
+ "parametres": [
+  {
+   "id": "qualite",
+   "nom": "Qualité du service",
+   "unite": "/100",
+   "role": "qualite",
+   "champ": "niveaux",
+   "defaut": 75,
+   "confiance": "moyenne"
+  },
+  {
+   "id": "prix",
+   "nom": "Commission par commande",
+   "unite": "F",
+   "role": "prix",
+   "champ": "prix_marge",
+   "marge_defaut": 300,
+   "defaut": 500,
+   "confiance": "moyenne"
+  },
+  {
+   "id": "quantite",
+   "nom": "Capacité de commandes par mois",
+   "unite": "",
+   "role": "quantite",
+   "min": 200,
+   "max": 20000,
+   "defaut": 3000,
+   "champ": "curseur",
+   "confiance": "basse"
+  },
+  {
+   "id": "marketing",
+   "nom": "Acquisition clients (total)",
+   "unite": "F",
+   "role": "marketing",
+   "min": 0,
+   "max": 2000000,
+   "defaut": 500000,
+   "champ": "curseur",
+   "confiance": "basse"
+  },
+  {
+   "id": "dev_serveurs",
+   "nom": "Développement et serveurs (mensuel)",
+   "unite": "F",
+   "role": "cout_fixe",
+   "min": 0,
+   "max": 1000000,
+   "defaut": 300000,
+   "champ": "curseur",
+   "confiance": "basse"
+  }
+ ],
+ "scene": {
+  "forme": "telephone"
+ },
+ "population": {
+  "segments": [
+   {
+    "id": "etudiant",
+    "nom": "Étudiant",
+    "n": 800,
+    "pouvoir": [
+     40000,
+     0.6
+    ],
+    "wtp0": 0.8,
+    "usage": 1.5,
+    "exigence": [
+     3,
+     7
+    ],
+    "heterogeneite": 0.57
+   },
+   {
+    "id": "menage",
+    "nom": "Ménage",
+    "n": 500,
+    "pouvoir": [
+     150000,
+     0.6
+    ],
+    "wtp0": 1.0,
+    "usage": 1.0,
+    "exigence": [
+     5.5,
+     4.5
+    ],
+    "heterogeneite": 0.8
+   },
+   {
+    "id": "restaurateur",
+    "nom": "Restaurateur",
+    "n": 200,
+    "pouvoir": [
+     400000,
+     0.7
+    ],
+    "wtp0": 1.1,
+    "usage": 3,
+    "exigence": [
+     7,
+     3
+    ],
+    "heterogeneite": 1.0
+   }
+  ]
+ }
+}

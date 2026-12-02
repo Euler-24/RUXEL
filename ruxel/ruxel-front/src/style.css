@@ -1,0 +1,24 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+@layer base { html,body{@apply bg-bk text-tx font-mono antialiased} ::selection{@apply bg-rd text-tx} }
+@layer components {
+  .btn{@apply inline-flex items-center justify-center gap-2 bg-rd text-tx px-5 py-3 text-sm font-bold uppercase tracking-wider transition hover:brightness-110 disabled:opacity-40 disabled:cursor-not-allowed}
+  .btn-ghost{@apply inline-flex items-center justify-center gap-2 border border-ln text-tx px-5 py-3 text-sm uppercase tracking-wider transition hover:border-rd hover:text-rd}
+  .card{@apply bg-p1 border border-ln p-5}
+  .input{@apply w-full bg-bk border border-ln px-3 py-2.5 text-sm text-tx placeholder:text-mu focus:outline-none focus:border-rd}
+  .label{@apply block text-[11px] uppercase tracking-widest text-mu mb-1.5}
+  .tag{@apply inline-block border border-ln px-2 py-0.5 text-[11px] uppercase tracking-wider text-mu}
+  .h1{@apply text-2xl sm:text-3xl font-bold leading-tight}
+  input[type=range]{@apply w-full accent-[#D93A2E]}
+}
+@media print {
+  header, footer, .no-print { display: none !important; }
+  html, body { background: #fff !important; }
+  body *, .text-tx, .text-mu { color: #111 !important; }
+  .text-rd, .bg-rd { color: #b02a20 !important; }
+  .bg-bk, .bg-p1, .bg-p2, .card { background: #fff !important; }
+  .card, .border-ln, table tr { border-color: #ccc !important; }
+  .fill-tx, .fill-mu { fill: #111 !important; }
+  svg rect[fill="#2C2C2C"] { fill: #e5e5e5 !important; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .card { break-inside: avoid; }
+}

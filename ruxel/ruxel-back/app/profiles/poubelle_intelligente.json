@@ -1,0 +1,110 @@
+{
+ "domaine": "produit_physique",
+ "nom": "Produit physique",
+ "modele": "unique",
+ "duree_mois": 12,
+ "base_adoption": 0.5,
+ "prix_reference": 150000,
+ "taille_marche_defaut": 300,
+ "parametres": [
+  {
+   "id": "qualite",
+   "nom": "Qualité du matériel du produit",
+   "unite": "/100",
+   "role": "qualite",
+   "champ": "niveaux",
+   "defaut": 75,
+   "confiance": "moyenne"
+  },
+  {
+   "id": "prix",
+   "nom": "Prix de vente",
+   "unite": "F",
+   "role": "prix",
+   "champ": "prix_marge",
+   "marge_defaut": 80000,
+   "defaut": 150000,
+   "confiance": "moyenne"
+  },
+  {
+   "id": "quantite",
+   "nom": "Nombre de produits réalisés",
+   "unite": "",
+   "role": "quantite",
+   "min": 10,
+   "max": 500,
+   "defaut": 100,
+   "champ": "curseur",
+   "confiance": "moyenne"
+  },
+  {
+   "id": "marketing",
+   "nom": "Budget marketing",
+   "unite": "F",
+   "role": "marketing",
+   "min": 0,
+   "max": 1000000,
+   "defaut": 200000,
+   "champ": "curseur",
+   "confiance": "haute"
+  }
+ ],
+ "scene": {
+  "forme": "cylindre"
+ },
+ "population": {
+  "segments": [
+   {
+    "id": "mairie",
+    "nom": "Mairie",
+    "n": 77,
+    "pouvoir": [
+     40000000.0,
+     0.9
+    ],
+    "wtp0": 0.9,
+    "usage": 7,
+    "exigence": [
+     7,
+     3
+    ],
+    "heterogeneite": 0.67,
+    "unites_par_client": 8
+   },
+   {
+    "id": "collecte",
+    "nom": "Entreprise de collecte",
+    "n": 25,
+    "pouvoir": [
+     25000000.0,
+     0.8
+    ],
+    "wtp0": 1.0,
+    "usage": 6,
+    "exigence": [
+     6,
+     4
+    ],
+    "heterogeneite": 0.8,
+    "unites_par_client": 20
+   },
+   {
+    "id": "universite",
+    "nom": "Université",
+    "n": 15,
+    "pouvoir": [
+     15000000.0,
+     0.7
+    ],
+    "wtp0": 0.8,
+    "usage": 5,
+    "exigence": [
+     4,
+     6
+    ],
+    "heterogeneite": 0.57,
+    "unites_par_client": 6
+   }
+  ]
+ }
+}

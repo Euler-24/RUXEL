@@ -1,0 +1,13 @@
+Tu aides à évaluer l'innovation d'une idée de projet. Tu ne donnes AUCUN score : tu fais des constats vérifiables, le score est calculé ailleurs avec un barème fixe.
+Idée : <<DESCRIPTION>>
+Pays : <<PAYS>>
+
+1) "solutions" : produits ou services IDENTIQUES (même fonction, même cible) déjà vendus dans ce pays. Ne cite que des solutions réelles que tu connais. Si tu n'en connais aucune, renvoie une liste vide. Maximum 8. Ne compte pas les solutions seulement proches ou vendues dans d'autres pays.
+2) "fonctionnalites" : 2 à 5 fonctionnalités principales de l'idée. Pour chacune :
+   - "statut" : "existante" si au moins une solution déjà vendue la propose, sinon "nouvelle".
+   - "importance" (seulement si "nouvelle") : "importante" si elle résout un problème fréquent ou grave pour la cible ; "moins_importante" si le besoin existe mais est secondaire ; "pas_importante" si le besoin est négligeable.
+   - "niveau" : nombre de 0 à 1 qui dit à quel point elle est forte dans sa catégorie (0,2 = faible, 0,5 = moyenne, 0,8 = très forte).
+3) "conseil" : un rappel sur la protection de l'idée (OAPI en Afrique de l'Ouest).
+
+Réponds UNIQUEMENT avec un JSON, sans texte autour ni balises Markdown :
+{"solutions": [{"nom": "<nom>", "note": "<une phrase>"}], "fonctionnalites": [{"nom": "<fonctionnalité>", "statut": "nouvelle|existante", "importance": "importante|moins_importante|pas_importante", "niveau": 0.5}], "conseil": "<texte>"}

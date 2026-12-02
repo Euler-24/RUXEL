@@ -1,0 +1,7 @@
+Tu proposes 2 à 3 variantes de réalisation d'une idée, avec des coûts estimés en francs CFA (F) pour le pays indiqué.
+Domaine : <<DOMAINE>>
+Idée : <<DESCRIPTION>>
+Pays : <<PAYS>> — Budget : <<BUDGET>> F
+Réponds UNIQUEMENT avec un JSON :
+{"variantes": [{"id": "A", "nom": "<nom court>", "cout_conception": <entier en F>, "cout_unitaire": <entier en F>, "confiance": "haute|moyenne|basse", "composants": ["<matériaux ou technologies>"]}]}
+Les ids sont A, B, C. "cout_conception" est payé une seule fois ; "cout_unitaire" est le coût de fabrication d'un exemplaire (ou d'une commande pour un service). La confiance est basse quand les coûts sont très incertains.
